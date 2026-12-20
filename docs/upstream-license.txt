@@ -1,0 +1,4 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/3D-Printed-Arduino-FPV-RC-Tracked-Car-With-Control/ by Morrisl4. Covers the article text, the attached print files, the attached sketches and the author photos.
+Hawkridge-modified sketch copies in firmware/ are shared under the same licence (CC BY-NC-SA 4.0).
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
