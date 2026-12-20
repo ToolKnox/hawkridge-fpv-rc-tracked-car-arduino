@@ -195,6 +195,8 @@ Do not feed the PA+LNA radio from the Nano 3V3 pin: on most Nano clones it canno
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-fpv-rc-tracked-car-arduino/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=fpv-rc-tracked-car-arduino)
 - [Bill of Material (PDF)](docs/FPV%20RC%20Tracked%20Car%20with%20Arduino%20and%20nRF24%20Controller%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/FPV%20RC%20Tracked%20Car%20with%20Arduino%20and%20nRF24%20Controller%20-%20Build%20Guide.pdf)
 

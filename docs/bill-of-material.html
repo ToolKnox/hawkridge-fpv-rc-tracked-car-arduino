@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FPV RC Tracked Car with Arduino and nRF24 Controller — Bill of Material</title>
+  <style>
+    :root { color-scheme: light; --ink:#10141a; --muted:#647080; --line:#d7dce3; --soft:#f5f7fa; --dark:#0f1724; --accent:#d95f21; --link:#0645ad; }
+    body { margin:0; font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif; color:var(--ink); background:#fff; }
+    header { background:linear-gradient(135deg,#0b0f16,#182334); color:white; padding:2.5rem min(7vw,5rem); }
+    header p { margin:.3rem 0 0; color:#cbd5e1; }
+    main { max-width:1180px; margin:0 auto; padding:2rem min(4vw,2rem) 4rem; }
+    h1 { margin:0; font-size:clamp(2rem,5vw,4rem); letter-spacing:-.04em; }
+    h2 { margin:2rem 0 .75rem; font-size:1.2rem; text-transform:uppercase; letter-spacing:.06em; color:var(--dark); }
+    h2 span { color:var(--muted); font-weight:500; text-transform:none; letter-spacing:0; }
+    .meta { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem; }
+    .meta a, .meta span { color:white; border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:.45rem .75rem; text-decoration:none; }
+    .summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin:1.25rem 0 2rem; }
+    .card { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:1rem; }
+    .card strong { display:block; font-size:1.8rem; }
+    table { width:100%; border-collapse:collapse; border:1px solid var(--line); }
+    th, td { padding:.7rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
+    th { background:#eef2f6; font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:#384252; }
+    tr:nth-child(even) td { background:#fbfcfd; }
+    .qty { white-space:nowrap; font-weight:700; width:5rem; }
+    a { color:var(--link); }
+    .primary-link { font-weight:700; color:#a44416; }
+    .muted, .empty { color:var(--muted); }
+    footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2rem; padding-top:1rem; font-size:.9rem; }
+    @media print { header { color:#000; background:#fff; border-bottom:2px solid #000; } .meta a, .meta span { color:#000; border-color:#999; } a { color:#000; } }
+    .more ul { columns:3 220px; padding-left:1.2rem; } .more li { margin:.3rem 0; }
+  </style>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const refHost = (() => {
+        try { return document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (_) { return ''; }
+      })();
+      const inferredSource = params.get('utm_source') || params.get('src') ||
+        (refHost.includes('printables') ? 'printables' :
+         refHost.includes('makerworld') ? 'makerworld' :
+         refHost.includes('thingiverse') ? 'thingiverse' :
+         refHost.includes('github') ? 'github' : 'direct');
+      const campaign = params.get('utm_campaign') || "fpv-rc-tracked-car-arduino";
+      document.querySelectorAll('a[data-affiliate-link="1"]').forEach((a) => {
+        try {
+          const u = new URL(a.href, window.location.href);
+          if (!u.searchParams.has('utm_source')) u.searchParams.set('utm_source', inferredSource);
+          if (!u.searchParams.has('utm_medium')) u.searchParams.set('utm_medium', 'bom_page');
+          if (!u.searchParams.has('utm_campaign')) u.searchParams.set('utm_campaign', campaign);
+          if (!u.searchParams.has('utm_content')) u.searchParams.set('utm_content', a.dataset.affiliateProvider || 'affiliate');
+          a.href = u.toString();
+          a.rel = 'noopener sponsored nofollow';
+          a.target = '_blank';
+        } catch (_) {}
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <p>Bill of Material</p>
+    <h1>FPV RC Tracked Car with Arduino and nRF24 Controller</h1>
+    <p>Clickable browser version for ordering and build planning.</p>
+    <div class="meta"><span>Revision 2026-12-20</span><span>30 rows</span><a href="https://github.com/ToolKnox/hawkridge-fpv-rc-tracked-car-arduino">Open 3D model listing</a></div>
+  </header>
+  <main>
+    <div class="summary">
+      <div class="card"><span>Rows</span><strong>30</strong></div>
+      <div class="card"><span>Total quantity</span><strong>55</strong></div>
+      <div class="card"><span>Updated</span><strong>2026-12-20</strong></div>
+    </div>
+    <section class="category"><h2>Electronics <span>20 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Arduino Uno R3 compatible board with USB cable</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3tP0BNT">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/o44I">Amazon / Geniuslink</a></td><td>Car controller: runs TrackedCar_Hawkridge.ino. Any Uno R3 (ATmega328P) clone. AliExpress: pick 1pcs With cable.</td></tr>
+<tr><td class="qty">1</td><td><strong>Arduino Nano V3 compatible board, ATmega328P, headers soldered</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c431v4WZ">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/BkNQP">Amazon / Geniuslink</a></td><td>Controller board; runs Controller_Hawkridge.ino. AliExpress: pick a Welding (soldered) option.</td></tr>
+<tr><td class="qty">×2</td><td><strong>NRF24L01+PA+LNA 2.4 GHz radio module with SMA antenna</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c36EF4Kh">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/qwXfKB">Amazon / Geniuslink</a></td><td>One in the car, one in the controller. Pick the PA+LNA version with the screw-on antenna, 2 pcs.</td></tr>
+<tr><td class="qty">1</td><td><strong>NRF24L01 socket adapter board with 3.3 V regulator</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3F39LWl">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/8yYaUq">Amazon / Geniuslink</a></td><td>Controller radio: the Nano 3V3 pin cannot feed a PA+LNA module; the adapter runs it from 5 V.</td></tr>
+<tr><td class="qty">1</td><td><strong>L298N dual H-bridge motor driver module</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c40pfYID">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/IWMOm">Amazon / Geniuslink</a></td><td>Drives both track motors from the 7.4 V pack; keep the 5 V enable jumper fitted.</td></tr>
+<tr><td class="qty">×2</td><td><strong>TT DC gear motor, 3-6 V, 1:48, yellow plastic gearbox</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4Nsq4ZX">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/VLPf">Amazon / Geniuslink</a></td><td>Track drive, one per side. Standard 1:48 TT motor (single or dual shaft); the drive gear fits its double-flat shaft.</td></tr>
+<tr><td class="qty">1</td><td><strong>SG90 9 g micro servo, 180 degree</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4slTgC9">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/CRb6y">Amazon / Geniuslink</a></td><td>Pans the FPV camera; the right stick moves it. 180 degree, not 360. AliExpress: pick 180 Degrees 1Pcs.</td></tr>
+<tr><td class="qty">1</td><td><strong>5.8 GHz micro AIO FPV camera with VTX, 25 mW, 40 channels</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3OdcvI9">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/colwUL">Amazon / Geniuslink</a></td><td>Camera and 5.8 GHz transmitter (AE: camera + small VTX board) fit the 25 x 18 mm case; 1S, 3.7-5 V.</td></tr>
+<tr><td class="qty">1</td><td><strong>5.8 GHz FPV receiver, USB UVC OTG (phone or PC)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4P5TFUt">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/XD8mDJ7">Amazon / Geniuslink</a></td><td>Shows the camera on an Android phone (OTG) or a PC as a webcam. Replaces receiver + AV grabber. AliExpress: NEW OTG.</td></tr>
+<tr><td class="qty">×3</td><td><strong>1S LiPo battery 3.7 V 1000-1200 mAh, 603450 size, with JST PH 2.0 plug</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3nJylN7">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/KO7VB">Amazon / Geniuslink</a></td><td>Two in series run the car (7.4 V), one runs the camera. AliExpress: pick 603450 1200mAh (503450 is a thinner pack).</td></tr>
+<tr><td class="qty">1</td><td><strong>1S LiPo USB charger for JST PH 2.0 batteries</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c36kpswh">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Rq2spAo">Amazon / Geniuslink</a></td><td>Charges the 1S packs over JST PH 2.0. Use LiPo 4.2 V, never LiHV 4.35 V. AliExpress: pick 1pcs lipo charger.</td></tr>
+<tr><td class="qty">1</td><td><strong>JST PH 2.0 2-pin pigtail cables, male and female</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3u2YtDT">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/s9tQO">Amazon / Geniuslink</a></td><td>Battery leads into the car and the camera so packs unplug for charging; you need 3 pairs. AliExpress: pick 5Pair.</td></tr>
+<tr><td class="qty">×3</td><td><strong>Mini toggle switch MTS-102 SPDT, 6 mm thread</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3z62FqV">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/C74f">Amazon / Geniuslink</a></td><td>Car power, camera power and controller power. Pick MTS-102 (ON-ON, 3 pins); fits the 7 mm holes.</td></tr>
+<tr><td class="qty">×2</td><td><strong>KY-023 dual-axis joystick module</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4qkLRsp">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/UC4utd">Amazon / Geniuslink</a></td><td>Left stick drives and steers, right stick pans the camera; 4 posts in the base. AliExpress: 1PCS-KY023, buy 2.</td></tr>
+<tr><td class="qty">×2</td><td><strong>Rotary potentiometer 10k (B10K), 16 mm, knurled 6 mm shaft</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3XRVTaV">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/ur6m3k9">Amazon / Geniuslink</a></td><td>Fills the two knob holes; the controller sketch reads them (the car ignores them). AliExpress: pick 10K Ohm.</td></tr>
+<tr><td class="qty">1</td><td><strong>Mini breadboard, 170 tie points</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3Rgm3c1">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/7i3Xgd">Amazon / Geniuslink</a></td><td>Holds the Nano and the radio adapter in the controller.</td></tr>
+<tr><td class="qty">1</td><td><strong>4 x AA battery holder with wire leads</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c30hVFnn">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/b3pD5S">Amazon / Geniuslink</a></td><td>Powers the controller (6 V into Nano VIN). Pick the 4 x AA, flat 2 x 2 holder with bare leads.</td></tr>
+<tr><td class="qty">×4</td><td><strong>AA alkaline batteries</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3jbidI9">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/xkSLP">Amazon / Geniuslink</a></td><td>Four for the controller. Alkaline (1.5 V); NiMH (1.2 V) gives too little for VIN. AliExpress: pick 4PCS AA.</td></tr>
+<tr><td class="qty">1</td><td><strong>Electrolytic capacitor 10 uF 25 V</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3ZtSqbT">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/zaZl">Amazon / Geniuslink</a></td><td>Across the car radio 3.3 V and GND pins, close to the module; you need one. AliExpress: pick 25V 10UF 20PCS.</td></tr>
+<tr><td class="qty">1</td><td><strong>Dupont jumper wires, male-female, male-male and female-female</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c40albyv">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/nswPM">Amazon / Geniuslink</a></td><td>All board-to-module links in the car and the controller. AliExpress: pick 20cm 3kinds 120pin.</td></tr></tbody></table></section><section class="category"><h2>Hardware <span>2 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">×8</td><td><strong>M3 x 20 mm pan head screws</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3nCVdPB">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/1o5SV">Amazon / Geniuslink</a></td><td>Joysticks: up through the 15 mm posts in the controller base, nut on top. AliExpress: M3 50pcs, Length 20mm.</td></tr>
+<tr><td class="qty">×8</td><td><strong>M3 hex nuts</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3bAA4YH">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/JSaAq">Amazon / Geniuslink</a></td><td>One on each joystick screw. AliExpress: pick M3 50pcs.</td></tr></tbody></table></section><section class="category"><h2>Supplies <span>4 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Double-sided foam mounting tape</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3D9VsrL">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/VBAjaRd">Amazon / Geniuslink</a></td><td>Holds the Uno, L298N, radio and batteries inside the car body.</td></tr>
+<tr><td class="qty">1</td><td><strong>Small nylon cable ties, 100 mm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3LO7BmN">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/CUTO">Amazon / Geniuslink</a></td><td>Holds the motors and tidies the wiring, as in the original build. AliExpress: 200Pcs, either colour.</td></tr>
+<tr><td class="qty">1</td><td><strong>ABS filament, 1.75 mm, 1 kg</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4csLjD3?SearchText=ABS+filament+1.75mm+1kg">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/JDBm">Amazon / Geniuslink</a></td><td>Only for the two FPV camera case parts: the camera gets warm enough to soften PLA.</td></tr>
+<tr><td class="qty">1</td><td><strong>PLA filament, 1.75 mm, 1 kg</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3n6LOxL">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/lwdG">Amazon / Geniuslink</a></td><td>Chassis, tracks, gears, rollers and the controller case. AliExpress: 1 kg spool, any colour.</td></tr></tbody></table></section><section class="category"><h2>Tools <span>4 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Soldering iron kit with stand and solder</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4r05bZ3">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/uaQF85">Amazon / Geniuslink</a></td><td>Switch, battery and motor leads. AliExpress: pick 110V US PLUG.</td></tr>
+<tr><td class="qty">1</td><td><strong>Wire stripper for 20-30 AWG wire</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4To0vkt">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/pruj">Amazon / Geniuslink</a></td><td>Battery leads and motor wires. AliExpress: pick 1PK-3001E (AWG 30-20).</td></tr>
+<tr><td class="qty">1</td><td><strong>Digital multimeter</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c41MH6jF">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/v7ib4R">Amazon / Geniuslink</a></td><td>Checks pack voltages and the radio supply before first power-up.</td></tr>
+<tr><td class="qty">1</td><td><strong>Precision screwdriver set</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3HzFSvr">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/wKBC7xI">Amazon / Geniuslink</a></td><td>L298N terminals, servo horn and the joystick screws.</td></tr></tbody></table></section>
+<section class="more"><h2>More projects <span>Bill of Material pages</span></h2><ul><li><a href="https://toolknox.github.io/hawkridge-modular-mini-conveyor-belt/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=fpv-rc-tracked-car-arduino">Modular Mini Conveyor Belt for Arduino Automation</a></li><li><a href="https://toolknox.github.io/hawkridge-stepper-linear-actuator-28byj48/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=fpv-rc-tracked-car-arduino">28BYJ-48 Stepper Linear Actuator with Printed Ball Screw</a></li><li><a href="https://toolknox.github.io/hawkridge-quadruped-bai-servo-12dof-robot/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=fpv-rc-tracked-car-arduino">Quadruped Bai Servo 12-DOF Desktop Robot Dog</a></li></ul></section>
+        <footer>This page is generated from the project Bill of Material data. Links may be affiliate links and help fund future builds.<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. AliExpress links on this page are affiliate links too.</p></footer>
+  </main>
+</body>
+</html>
